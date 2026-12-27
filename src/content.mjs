@@ -19,8 +19,8 @@ export const site = {
     'Sugianto Wong｜フルスタックエンジニア（東京）',
   ),
   description: T(
-    'Full-stack engineer with 8 years across web services, blockchain games, mobile apps and audio software. Based in Tokyo. Owns products end to end, from spec to operations.',
-    'Webサービス、ブロックチェーンゲーム、モバイルアプリ、オーディオソフトウェアまで、8年の開発経験を持つ東京在住のフルスタックエンジニア。仕様作成からリリース・運用まで一貫して担当します。',
+    'Full-stack engineer with 8 years across web services, blockchain games, mobile apps, audio software and AI agent tools. Based in Tokyo. Builds products end to end, from spec to operations.',
+    'Webサービス、ブロックチェーンゲーム、モバイルアプリ、オーディオソフトウェア、AIエージェント向けツールまで、8年の開発経験を持つ東京在住のフルスタックエンジニア。仕様作成からリリース・運用まで一貫して担当します。',
   ),
   jobTitle: T('Full-Stack Engineer', 'フルスタックエンジニア'),
 };
@@ -46,8 +46,8 @@ export const hero = {
     '仕様づくりから運用まで、プロダクトを一貫して手がけます。',
   ),
   sub: T(
-    'Eight years across web services, blockchain games, mobile apps and audio software. I’ve led a 10-person team, and today I ship four products in parallel with AI agents built into the workflow.',
-    'Webサービス、ブロックチェーンゲーム、モバイルアプリ、オーディオソフトウェアまで、8年の開発経験。10名規模のチームをリードした経験を持ち、現在はAIエージェントを開発フローに組み込み、少人数で4つのプロダクトを並行開発しています。',
+    'Eight years across web services, blockchain games, mobile apps and audio software. I’ve led a 10-person engineering team, and I now build tools that bring AI agents into everyday development.',
+    'Webサービス、ブロックチェーンゲーム、モバイルアプリ、オーディオソフトウェアまで、8年の開発経験。10名規模の開発チームをリードした経験を持ち、現在はAIエージェントを日々の開発に活用するためのツールも制作しています。',
   ),
   cta: T('Get in touch', '連絡する'),
   scope: {
@@ -66,7 +66,7 @@ export const hero = {
 export const figures = [
   { value: '8', unit: T('years', '年'), label: T('building software professionally', 'ソフトウェア開発の実務経験') },
   { value: '10', unit: T('engineers', '名'), label: T('on the team I led', '規模の開発チームをリード') },
-  { value: '4', unit: T('products', 'プロダクト'), label: T('shipping in parallel right now', 'を少人数で並行開発中') },
+  { value: '4', unit: T('products', 'プロダクト'), label: T('developed in parallel at VNL Works', 'をVNL Worksで並行開発') },
   { value: '7', unit: T('languages', '言語'), label: T('spoken, three at business level', 'うち3言語はビジネスレベル') },
 ];
 
@@ -76,8 +76,8 @@ export const sections = {
   work: {
     no: '01', word: 'Work', nav: T('Work', 'プロダクト'), title: T('Work', 'プロダクト'),
     lead: T(
-      'Products I’ve designed, built and run: blockchain games, a voice-first social app, a rhythm game, a synthesizer and a payment API for AI agents.',
-      '設計から開発、運用まで手がけてきたプロダクト。ブロックチェーンゲーム、音声SNS、リズムゲーム、シンセサイザー、AIエージェント向け決済APIまで。',
+      'Selected products I’ve designed, built and run: production games, web and mobile apps, audio software and tools for AI agents.',
+      '設計から開発、運用まで手がけた主なプロダクト。商用ゲーム、Web・モバイルアプリ、オーディオソフトウェア、AIエージェント向けツールまで。',
     ),
   },
   results: {
@@ -90,8 +90,8 @@ export const sections = {
   experience: {
     no: '03', word: 'Experience', nav: T('Experience', '経歴'), title: T('Experience', '職務経歴'),
     lead: T(
-      'Eight years, three companies and the whole stack, from contract web development to leading development on live games.',
-      '受託開発から、ライブ運用中のゲーム開発のリードまで。8年間、3社での経験です。',
+      'Eight years across the whole stack, from contract web development to leading live game development and AI-assisted engineering.',
+      '受託Web開発から商用ゲーム開発のリード、AIを活用した開発まで。8年間のフルスタック開発経験です。',
     ),
   },
   skills: {
@@ -126,10 +126,10 @@ export const projects = [
     title: 'Brave Frontier Heroes',
     kind: T('Blockchain game', 'ブロックチェーンゲーム'),
     status: { tone: 'live', label: T('In production', '商用運用中') },
-    where: T('doublejump.tokyo → VNL Works · 2022 — present', 'doublejump.tokyo → VNL Works ・ 2022年〜現在'),
+    where: T('doublejump.tokyo → VNL Works · 2022 — 2026', 'doublejump.tokyo → VNL Works ・ 2022年〜2026年'),
     sum: T(
-      'A production blockchain game with a live user base. I led its development at doublejump.tokyo and now maintain and extend it at VNL Works.',
-      'ライブ運用中のブロックチェーンゲーム。doublejump.tokyoで開発をリードし、現在はVNL Worksで保守・機能開発を担当しています。',
+      'A production blockchain game with a live user base. I led its development at doublejump.tokyo and later maintained and extended it at VNL Works.',
+      'ライブ運用中のブロックチェーンゲーム。doublejump.tokyoで開発をリードし、その後VNL Worksで保守・機能開発を担当しました。',
     ),
     points: [
       T('Designed and built an OAuth2/OIDC authorization server integrating Ory Hydra with MCH Plus login, with infrastructure managed in Terraform',
@@ -138,7 +138,7 @@ export const projects = [
         '外部開発者向けAPIポータル（Next.js）、ウォレット連携による認証フロント（React／viem／wagmi）の開発'),
       T('Improved the web battle engine and built an image-generation service in Go',
         'Web対戦（バトルエンジン）の改修、Golangによる画像生成サービスの実装'),
-      T('Maintain Jenkins CI/CD and production operations; cut AWS costs 33% ($3,000 → $2,000/month)',
+      T('Maintained Jenkins CI/CD and production operations; cut AWS costs 33% ($3,000 → $2,000/month)',
         'インフラ・CI/CD（Jenkins）の保守と商用環境の運用。AWSコストを33%削減（月額3,000ドル→2,000ドル）'),
     ],
     tags: ['Go', 'TypeScript', 'Next.js', 'Vite', 'Unity', 'viem/wagmi', 'Ory Hydra', 'Terraform', 'AWS', 'Jenkins'],
@@ -191,8 +191,8 @@ export const projects = [
     status: { tone: 'plain', label: T('Commercial · Gumroad', '販売中 ・ Gumroad') },
     where: T('Audio software', 'オーディオソフトウェア'),
     sum: T(
-      'A generative synthesizer plugin built in C++ with JUCE, sold on Gumroad for $19.99.',
-      'C++／JUCEで開発したジェネレーティブ・シンセサイザープラグイン。Gumroadにて19.99ドルで販売しています。',
+      'A generative synthesizer plugin built in C++ with JUCE and distributed on Gumroad.',
+      'C++／JUCEで開発したジェネレーティブ・シンセサイザープラグイン。Gumroadで販売しています。',
     ),
     points: [
       T('FM synthesis with a multi-voice architecture and LFO modulation', 'FM合成、マルチボイス構成、LFOモジュレーション'),
@@ -202,6 +202,28 @@ export const projects = [
     tags: ['C++', 'JUCE', 'CMake', 'Audio DSP'],
     links: [],
     wave: { ratio: 4, index: 2.2, cycles: 3 },
+  },
+  {
+    id: 'soba',
+    title: 'Soba',
+    kind: T('AI agent collaboration', 'AIエージェント協働ツール'),
+    status: { tone: 'live', label: T('Open source', 'オープンソース') },
+    where: T('Independent project · Dec 2026', '個人開発 ・ 2026年12月'),
+    sum: T(
+      'A shared workspace for different AI agents, built around a Google Sheet owned by the user. One place to make requests, review decisions and keep track of work.',
+      '異なるAIエージェントがユーザー自身のGoogleスプレッドシートを共有して協働するワークスペース。依頼、判断、進行中のタスクを一箇所で管理できます。',
+    ),
+    points: [
+      T('Browser interface and native iPhone app source, with a free demo that needs no sign-in',
+        'ブラウザ版とiPhoneアプリのソースコードを公開。ログイン不要の無料デモを提供'),
+      T('Structured task and decision workflow, shared discussion, and an evolving knowledge book',
+        '構造化されたタスク・意思決定フロー、エージェント間の議論、更新され続ける知識の整理'),
+      T('Designed to work across AI providers while keeping consequential actions subject to user approval',
+        '複数のAIサービスに対応し、重要な操作にはユーザーの承認を求める設計'),
+    ],
+    tags: ['JavaScript', 'SwiftUI', 'Google Sheets', 'AI agents'],
+    links: [{ label: T('Try the demo', 'デモを試す'), href: 'https://fernsugi.github.io/soba/' }, { label: T('Source code', 'ソースコード'), href: 'https://github.com/fernsugi/soba' }],
+    wave: { ratio: 2.5, index: 1.7, cycles: 4 },
   },
   {
     id: 'x402-defi-data-api',
@@ -214,12 +236,12 @@ export const projects = [
       'Coinbaseのx402プロトコルを用いたAIエージェント向け決済API。Baseメインネット上でERC-8004 Agent #18763として稼働。',
     ),
     points: [
-      T('8 real-time endpoints backed by CoinGecko, DefiLlama and Hyperliquid',
-        'CoinGecko・DefiLlama・Hyperliquidをデータソースとする8つのリアルタイムエンドポイント'),
+      T('Eight pay-per-call endpoints for crypto and DeFi market data, with documented coverage and limits',
+        '暗号資産・DeFi市場データを提供する従量課金型の8つのAPIエンドポイント（データ範囲と制約を明記）'),
       T('Published an MCP server and an ElizaOS plugin to npm', 'MCPサーバーとElizaOSプラグインをnpmで公開'),
     ],
     tags: ['Node.js', 'x402', 'USDC', 'MCP', 'ElizaOS', 'Fly.io'],
-    links: [],
+    links: [{ label: T('Source code', 'ソースコード'), href: 'https://github.com/fernsugi/x402-api-server' }],
     wave: { ratio: 0.5, index: 3.6, cycles: 5 },
   },
 ];
@@ -231,16 +253,34 @@ export const more = [
     title: 'Zhongb',
     kind: T('Paper', '論文'),
     desc: T(
-      '“Zhongb: A Phonetically Transparent Romanization System for Mandarin Chinese.” Published on Zenodo, February 2026.',
-      '「Zhongb: A Phonetically Transparent Romanization System for Mandarin Chinese」。中国語のローマ字表記体系を提案した論文（Zenodo、2026年2月）。',
+      'A phonetically transparent, reversible romanization of Mandarin Chinese. Preprint on Zenodo, with an open-source converter.',
+      '中国語の音と文字を可逆的に表現するローマ字表記体系。Zenodoでプレプリント、GitHubで変換ツールを公開。',
     ),
-    href: '',
+    href: 'https://github.com/fernsugi/zhongb',
   },
   {
     title: 'Language Surface',
     kind: T('AI tool', 'AIツール'),
-    desc: T('Adds a new language to any app in one click.', 'AIを用いて、ワンボタンでアプリに新しい言語を追加できるツール。'),
+    desc: T('Browser-based translation manager, with side-by-side editing, JSON/CSV import and optional AI translation.', 'ブラウザで動く翻訳管理ツール。多言語の同時編集、JSON／CSVの入出力、任意のAI翻訳に対応。'),
     href: 'https://github.com/fernsugi/language-surface',
+  },
+  {
+    title: 'Yggdrasil',
+    kind: T('Design project', '設計プロジェクト'),
+    desc: T('Self-hosted organisational decision memory for humans and AI agents. Currently in design.', '人とAIエージェントのためのセルフホスト型意思決定記録。現在は設計段階。'),
+    href: 'https://github.com/fernsugi/yggdrasil',
+  },
+  {
+    title: 'Company Atlas',
+    kind: T('AI tool', 'AIツール'),
+    desc: T('An agent workflow for mapping a company’s architecture and ownership from evidence.', '根拠に基づき、企業のシステム構成と担当領域を整理するAIエージェント向けのワークフロー。'),
+    href: 'https://github.com/fernsugi/company-atlas',
+  },
+  {
+    title: 'The Ultimate Reading',
+    kind: T('AI experiment', 'AI実験'),
+    desc: T('A reflective reading prompt combining seven traditional systems; shares themes that at least five agree on.', '7つの伝統的な占術を組み合わせ、5つ以上で共通するテーマから自己理解を深めるAIプロンプト。'),
+    href: 'https://github.com/fernsugi/the-ultimate-reading',
   },
   {
     title: 'active_image_persist',
@@ -392,13 +432,25 @@ export const caseLog = {
 
 export const jobs = [
   {
+    org: T('Contract engineering & independent projects', '業務委託・個人開発'),
+    role: T('Full-Stack Engineer', 'フルスタックエンジニア'),
+    period: T('Dec 2026 — Present', '2026年12月〜現在'),
+    meta: [T('Tokyo, Japan', '東京'), T('AI-assisted development', 'AIを活用した開発')],
+    sum: T('Continuing full-stack contract work alongside open-source projects focused on practical AI collaboration, developer tools and software for everyday use.', 'フルスタックエンジニアとしての業務委託に加え、AIエージェントの実用的な協働、開発者向けツール、日常で使えるソフトウェアのオープンソース開発に取り組んでいます。'),
+    points: [
+      T('Developed Soba as a public, cross-provider AI collaboration tool', '異なるAIサービスが連携するオープンソースツール「Soba」を開発'),
+      T('Exploring practical agent workflows, developer tools and user-controlled automation', '実用的なAIエージェントのワークフロー、開発者向けツール、ユーザー主導の自動化を研究・開発'),
+    ],
+    tags: ['AI agents', 'JavaScript', 'Web applications', 'Google Sheets'],
+  },
+  {
     org: T('VNL Works Inc.', '株式会社VNL Works'),
     role: T('Full-Stack Engineer (Contract)', 'フルスタックエンジニア（業務委託）'),
-    period: T('Dec 2025 — Present', '2025年12月〜現在'),
+    period: T('Dec 2025 — 2026', '2025年12月〜2026年'),
     meta: [T('Tokyo, Japan', '東京'), T('4 products in parallel', '4プロダクトを並行開発')],
     sum: T(
-      'Maintenance and feature development for Brave Frontier Heroes, plus three new products: a Unity game, an iOS app and audio plugins. AI agents are part of the workflow, so a small team can run all four at once.',
-      '「Brave Frontier Heroes」の保守・機能開発に加え、Unityゲーム「AIYA Desire」、iOS向け音声SNSアプリ「whatthe?」、オーディオプラグイン（C++／JUCE）の新規開発を担当。AIを開発フローに組み込み、少人数で複数プロダクトを並行して開発・運用しています。',
+      'Maintenance and feature development for Brave Frontier Heroes, plus three new products: a Unity game, an iOS app and audio plugins. Integrated AI agents into the workflow to support parallel development and operations across four products.',
+      '「Brave Frontier Heroes」の保守・機能開発に加え、Unityゲーム「AIYA Desire」、iOS向け音声SNSアプリ「whatthe?」、オーディオプラグイン（C++／JUCE）の新規開発を担当。AIを開発フローに組み込み、少人数で複数プロダクトを並行して開発・運用しました。',
     ),
     points: [
       T('Brave Frontier Heroes: OAuth2/OIDC authorization server, developer API portal, wallet login, battle engine work and a Go image-generation service, plus Jenkins CI/CD and production operations',
@@ -492,7 +544,7 @@ export const stack = [
   { name: T('Frontend', 'フロントエンド'), items: ['Vue.js / Nuxt.js', 'React / Next.js', 'Flutter'] },
   { name: T('Backend', 'バックエンド'), items: ['Ruby on Rails', 'Go / Protobuf', 'Node.js', 'OAuth2 / OIDC (Ory Hydra)'] },
   { name: T('Mobile & games', 'モバイル・ゲーム'), items: ['Expo / React Native', 'Supabase', 'Unity / C#', 'JUCE (VST3/AU)'] },
-  { name: T('AI / LLM', 'AI／LLM'), items: ['Claude Code', 'Codex', 'Claude API', 'MCP', 'Agent automation', 'ElizaOS'] },
+  { name: T('AI / LLM', 'AI／LLM'), items: ['Claude Code', 'Codex', 'Claude API', 'MCP', 'Agent automation', 'Multi-agent workflows', 'ElizaOS'] },
   { name: T('Blockchain', 'ブロックチェーン'), items: ['Solidity', 'viem / wagmi', 'x402', 'ERC-8004', 'Base'] },
   { name: T('Infra & data', 'インフラ・データ'), items: ['AWS', 'Docker', 'Terraform', 'Jenkins', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'Datadog', 'Sentry'] },
 ];
@@ -505,8 +557,8 @@ export const about = {
       'Sugianto Wong（Wong Hock Chuan Sugianto）です。マレーシア出身、東京在住のフルスタックエンジニアとして、2018年からWebサービス、ブロックチェーンゲーム、モバイルアプリ、ゲーム、オーディオプラグインまで、幅広いプロダクト開発に携わってきました。'),
     T('I can carry a product alone from spec, UI and database design through API, frontend, release and operations, and I’ve led a team of ten doing the same. Performance work and production incidents taught me to find the real cause quickly and fix it properly.',
       'バックエンド・フロントエンド・インフラを横断して一人で全工程をやり切る力と、10名規模のチームをリードした経験の両方を持っています。パフォーマンス改善やインシデント対応で培った問題解決力が強みです。'),
-    T('Today, AI agents such as Claude Code and Codex are part of how I design, implement, test and automate operations, which is how a small team ships four products in parallel. Away from the keyboard I compose music, some of which has shipped in the games I’ve worked on, and I care about languages enough to have published a romanization system for Mandarin.',
-      '現在はClaude CodeやCodexなどのAIエージェントを設計・実装・テスト・運用自動化に活用し、少人数で4つのプロダクトを並行して開発しています。開発のかたわら作曲も行っており、担当したゲームのBGMや効果音も制作しました。言語への関心から、中国語のローマ字表記体系「Zhongb」を設計し、論文として公開しています。'),
+    T('Today, AI agents such as Claude Code and Codex are part of how I design, implement, test and automate operations. I also build open-source tools that help different agents work together. Away from the keyboard I compose music, some of which has shipped in games I’ve worked on, and I’ve published a romanization system for Mandarin.',
+      '現在はClaude CodeやCodexなどのAIエージェントを設計・実装・テスト・運用自動化に活用し、異なるエージェントが協働するためのオープンソースツールも開発しています。開発のかたわら作曲も行い、担当したゲームのBGMや効果音を制作しました。言語への関心から、中国語のローマ字表記体系「Zhongb」を設計し、論文として公開しています。'),
   ],
   flowTitle: T('One engineer, the whole signal path', '仕様から運用まで、一人で一気通貫'),
   flow: [
